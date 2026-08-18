@@ -1,0 +1,30 @@
+{
+  "short_name": "SmartLanguage",
+  "name": "SmartLanguage - Primary School Multilingual Reading Portal",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "Learn Urdu, Marathi, Hindi, and English step-by-step reading with phonic audio lessons, Noor-e-Urdu primer, digital slate, and offline support."
+}

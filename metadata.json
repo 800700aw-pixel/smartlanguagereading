@@ -1,0 +1,6 @@
+{
+  "name": "SmartLanguage",
+  "description": "SmartLanguage - Step-by-step school reading and writing application with phonics audio, word breakdown, digital slate, and teacher assessment tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bgGrad192" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#312e81" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bgGrad192)" />
+  <rect x="36" y="36" width="120" height="120" rx="20" fill="#ffffff" fill-opacity="0.15" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.3" />
+  <text x="72" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900" text-anchor="middle" fill="#ffffff">ا</text>
+  <text x="120" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="900" text-anchor="middle" fill="#38bdf8">अ</text>
+  <text x="72" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900" text-anchor="middle" fill="#fef08a">म</text>
+  <text x="120" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="900" text-anchor="middle" fill="#fef08a">Aa</text>
+</svg>
